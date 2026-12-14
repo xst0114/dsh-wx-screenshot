@@ -1,0 +1,71 @@
+{
+  "name": "dsh-wx-screenshot",
+  "version": "1.0.3",
+  "type": "module",
+  "description": "WeChat-style full-screen screenshot for DeepSeek Harness: one scissors button, a native overlay over the whole desktop, and the crop lands silently in your composer.",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "build/Snip.cs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "screenshot",
+    "snip",
+    "wechat"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-file-upload"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/__OWNER__/dsh-wx-screenshot.git"
+  },
+  "homepage": "https://github.com/__OWNER__/dsh-wx-screenshot#readme",
+  "bugs": {
+    "url": "https://github.com/__OWNER__/dsh-wx-screenshot/issues"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.0-0",
+    "react": ">=18.2.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": { "optional": true },
+    "@deepseek-ai/dsh-host-webserver": { "optional": true },
+    "react": { "optional": true }
+  }
+}

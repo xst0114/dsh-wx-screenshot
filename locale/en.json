@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WeChat-style screenshot",
+    "description": "A scissors button in the composer: one click opens a full-screen snip mask, minimizes the current window by default, and silently attaches the crop to your input. Hover-to-highlight windows, retry and cancel are supported; falls back to an in-browser mask when the native overlay cannot start.",
+    "detail": "docs/DETAIL.md"
+  }
+}

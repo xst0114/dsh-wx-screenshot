@@ -1,0 +1,4 @@
+# dsh-wx-screenshot bundle patch: register the host row into the profile layer stack.
+- insert:
+    - id: dsh-wx-screenshot
+      name: dsh-wx-screenshot
