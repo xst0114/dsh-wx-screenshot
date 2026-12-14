@@ -52,11 +52,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/__OWNER__/dsh-wx-screenshot.git"
+    "url": "git+https://github.com/xst0114/dsh-wx-screenshot.git"
   },
-  "homepage": "https://github.com/__OWNER__/dsh-wx-screenshot#readme",
+  "homepage": "https://github.com/xst0114/dsh-wx-screenshot#readme",
   "bugs": {
-    "url": "https://github.com/__OWNER__/dsh-wx-screenshot/issues"
+    "url": "https://github.com/xst0114/dsh-wx-screenshot/issues"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": ">=4.0.1",

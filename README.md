@@ -20,7 +20,7 @@
 ## 安装
 
 ```bash
-dsh plugin --profile desktop add github:OWNER/dsh-wx-screenshot
+dsh plugin --profile desktop add github:xst0114/dsh-wx-screenshot
 ```
 
 把 `OWNER` 换成仓库所属账号；桌面端用 `desktop`，命令行 `dsh web` 一般用 `web`。装完重启 DSH 并刷新页面。
